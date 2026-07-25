@@ -1,6 +1,4 @@
-# Courtney-Dunlap
-
-# Hi, I'm Courtney Dunlap 👋
+# Courtney-Dunlap👋
 
 ## Senior Software Engineer | Full-Stack & AI Systems
 
