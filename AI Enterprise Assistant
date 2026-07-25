@@ -1,1 +1,26 @@
-
+ai-enterprise-assistant
+│
+├── backend
+│   ├── app
+│   │   ├── api
+│   │   ├── models
+│   │   ├── services
+│   │   ├── agents
+│   │   └── rag
+│   │
+│   ├── Dockerfile
+│   └── requirements.txt
+│
+├── frontend
+│   ├── src
+│   ├── components
+│   └── pages
+│
+├── database
+│
+├── infrastructure
+│   ├── terraform
+│
+├── tests
+│
+└── README.md
